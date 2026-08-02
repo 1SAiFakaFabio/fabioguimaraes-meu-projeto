@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cadastro de aluno</title><link rel="stylesheet" href="../css/style.css"></head>
+<body><nav class="navbar"><a class="brand" href="../index.html">Gestão Acadêmica</a><div class="nav-links"><a href="index.html">Alunos</a><a href="../cursos/index.html">Cursos</a></div></nav><main class="container"><div class="panel form"><h1>Cadastro de aluno</h1><form><label>Nome completo<input name="nome" required></label><label>E-mail<input name="email" type="email" required></label><label>Telefone<input name="telefone" placeholder="(xx) xxxxx-xxxx"></label><label>Curso<select name="curso" id="curso" required><option value="">Carregando cursos...</option></select></label><button class="btn" type="submit">Salvar</button> <a class="btn secondary" href="index.html">Cancelar</a></form></div></main><script src="../js/app.js"></script><script src="../js/alunos.js"></script><script>initAlunoForm()</script></body></html>
