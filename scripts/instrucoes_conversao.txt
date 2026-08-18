@@ -1,0 +1,98 @@
+=============================================================
+INSTRUÇÕES PARA CONVERSÃO DO RELATÓRIO
+=============================================================
+
+## OPÇÃO 1: CONVERTER COM MICROSOFT WORD (Recomendado)
+
+1. Abra o Microsoft Word
+2. Clique em: File > Open
+3. Navegue até: relatorio/relatorio_completo.md
+4. O Word irá converter automaticamente
+5. Formate com:
+   - Fonte: Times New Roman, 12pt
+   - Espaçamento: 1,5 linhas
+   - Margens: 2,5cm (todos os lados)
+6. Insira as 4 imagens nos locais marcados
+7. Salve como: relatorio_completo.docx
+8. Exporte para PDF se necessário
+
+## OPÇÃO 2: CONVERTER COM PANDOC (Automático)
+
+Pré-requisito: Instalar Pandoc
+- Windows: https://github.com/jgm/pandoc/releases
+- Mac: brew install pandoc
+- Linux: sudo apt-get install pandoc
+
+Comandos:
+
+# Converter Markdown para Word (.docx)
+pandoc relatorio/relatorio_completo.md -o relatorio/relatorio_completo.docx
+
+# Converter Markdown para PDF
+pandoc relatorio/relatorio_completo.md -o relatorio/relatorio_completo.pdf
+
+# Converter com formatação ABNT (requer template)
+pandoc relatorio/relatorio_completo.md --reference-doc=template_abnt.docx -o relatorio/relatorio_completo.docx
+
+## OPÇÃO 3: CONVERTER COM GOOGLE DOCS
+
+1. Acesse: https://docs.google.com
+2. Crie um novo documento
+3. Clique em File > Import
+4. Selecione: relatorio/relatorio_completo.md
+5. O conteúdo será importado
+6. Insira as imagens
+7. Clique em File > Download > Microsoft Word (.docx)
+8. Ou: File > Download > PDF Document
+
+## OPÇÃO 4: USAR FERRAMENTAS ONLINE
+
+Sites que convertem Markdown para Word/PDF:
+- Pandoc Online: https://pandoc.org/try/
+- CloudConvert: https://cloudconvert.com/
+- Zamzar: https://www.zamzar.com/
+
+## FORMATAÇÃO ABNT
+
+Ao converter, certifique-se de:
+
+✓ Fonte: Times New Roman, 12pt
+✓ Espaçamento: 1,5 linhas
+✓ Margens:
+  - Esquerda: 3cm
+  - Direita: 2cm
+  - Superior: 2,5cm
+  - Inferior: 2,5cm
+✓ Alinhamento: Justificado
+✓ Numeração de páginas: Inferior direito
+✓ Títulos: 14pt, negrito
+✓ Subtítulos: 12pt, negrito
+
+## INSERÇÃO DE IMAGENS
+
+1. Abra o relatório em Word
+2. Localize: [IMAGEM X INSERIR AQUI]
+3. Delete o marcador
+4. Insert > Pictures > From this device
+5. Selecione a imagem em: imagens/
+6. Insira a legenda (Figura X – Descrição)
+7. Centralize e redimensione
+8. Repita para as 4 imagens
+
+## VERIFICAÇÃO FINAL
+
+Antes de enviar, verifique:
+□ Todas as imagens inseridas
+□ Formatação Times New Roman 12pt
+□ Espaçamento 1,5
+□ Margens corretas
+□ Numeração de páginas
+□ Sumário atualizado
+□ Referências em ABNT
+□ Sem erros de digitação
+□ Todos os 9 tópicos presentes
+
+=============================================================
+Por: Fabio Pessoa Guimaraes
+Data: 18 de agosto de 2026
+=============================================================

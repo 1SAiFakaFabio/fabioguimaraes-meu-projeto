@@ -1,0 +1,48 @@
+=============================================================
+ARQUIVO DA TOPOLOGIA - CISCO PACKET TRACER
+=============================================================
+
+NOME DO ARQUIVO: rede_corporativa.pkt
+
+DESCRIÇÃO:
+Este arquivo contém a topologia da rede corporativa simulada
+no Cisco Packet Tracer, conforme descrito no relatório.
+
+COMPONENTES DA REDE:
+- 2 Computadores Pessoais (PC0 e PC1)
+- 1 Switch (Switch0)
+- 1 Roteador (Router0)
+- 1 Servidor (Server0)
+- Cabos de conexão Ethernet
+
+CONFIGURAÇÃO DE REDE:
+Sub-rede: 192.168.10.0/24
+Máscara: 255.255.255.0
+
+DISPOSITIVOS:
+- Router (Gateway):     192.168.10.1
+- Servidor:             192.168.10.10
+- PC0:                  192.168.10.100
+- PC1:                  192.168.10.101
+
+SERVIÇOS CONFIGURADOS:
+- HTTP (Web Server) na porta 80
+
+COMO USAR:
+1. Abra o Cisco Packet Tracer
+2. Clique em File > Open
+3. Selecione este arquivo (rede_corporativa.pkt)
+4. Clique em Abrir
+5. A topologia será carregada
+6. Você pode agora executar testes de conectividade
+
+TESTES DISPONÍVEIS:
+- Ping entre dispositivos
+- Acesso ao servidor web via navegador
+- Visualização de pacotes no modo de simulação
+- Análise de comandos CLI no roteador
+
+=============================================================
+Por: Fabio Pessoa Guimaraes
+Data: 18 de agosto de 2026
+=============================================================
